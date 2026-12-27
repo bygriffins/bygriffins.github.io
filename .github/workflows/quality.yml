@@ -1,0 +1,84 @@
+name: Portfolio quality checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [redesign/exhibition]
+
+permissions:
+  contents: read
+
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check JavaScript syntax
+        run: node --check js/site.js
+
+      - name: Check HTML references and anchors
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import unquote, urlsplit
+          import sys
+
+          class PageParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ids = []
+                  self.references = []
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if attrs.get("id"):
+                      self.ids.append(attrs["id"])
+                  for key in ("href", "src"):
+                      value = attrs.get(key)
+                      if value:
+                          self.references.append((key, value))
+
+          page = Path("index.html")
+          parser = PageParser()
+          parser.feed(page.read_text(encoding="utf-8"))
+          errors = []
+
+          duplicates = sorted({item for item in parser.ids if parser.ids.count(item) > 1})
+          if duplicates:
+              errors.append("Duplicate IDs: " + ", ".join(duplicates))
+
+          known_ids = set(parser.ids)
+          for kind, value in parser.references:
+              parsed = urlsplit(value)
+              if parsed.scheme or parsed.netloc or value.startswith("//"):
+                  continue
+              if parsed.path:
+                  target = Path(unquote(parsed.path))
+                  if not target.exists():
+                      errors.append(f"Missing local {kind}: {value}")
+              if parsed.fragment and parsed.fragment not in known_ids and not parsed.path:
+                  errors.append(f"Missing page anchor: #{parsed.fragment}")
+
+          if errors:
+              print("\\n".join(errors))
+              sys.exit(1)
+          print(f"Checked {len(parser.ids)} IDs and {len(parser.references)} local references.")
+          PY
+
+      - name: Check CSS brace balance
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          css = Path("css/site.css").read_text(encoding="utf-8")
+          if css.count("{") != css.count("}"):
+              raise SystemExit("CSS braces are unbalanced.")
+          print("CSS brace balance passed.")
+          PY
