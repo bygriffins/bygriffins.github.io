@@ -4,7 +4,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [redesign/exhibition]
+    branches: [redesign/exhibition, redesign/editorial-rework]
 
 permissions:
   contents: read
@@ -68,7 +68,7 @@ jobs:
                   errors.append(f"Missing page anchor: #{parsed.fragment}")
 
           if errors:
-              print("\\n".join(errors))
+              print("\n".join(errors))
               sys.exit(1)
           print(f"Checked {len(parser.ids)} IDs and {len(parser.references)} local references.")
           PY
