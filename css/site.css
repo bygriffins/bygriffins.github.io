@@ -272,3 +272,12 @@ img,svg{display:block;max-width:100%}
   html{scroll-behavior:auto}
   *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
+
+/* Quiet motion and user-controlled reduction */
+.motion-toggle{border:0;border-bottom:1px solid var(--orange);padding:0 0 6px;background:transparent;color:inherit;font:8px var(--mono);letter-spacing:.08em;cursor:pointer}
+.motion-toggle:hover{color:var(--orange)}
+.nfly-orbit{animation:orbit-turn 34s linear infinite}
+@keyframes orbit-turn{to{transform:rotate(335deg) scaleY(.55)}}
+body.motion-reduced,body.motion-reduced html{scroll-behavior:auto}
+body.motion-reduced *,body.motion-reduced *::before,body.motion-reduced *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(max-width:540px){.motion-toggle{justify-self:start}}
