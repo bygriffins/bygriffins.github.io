@@ -1,17 +1,16 @@
 # GRIFFINS — Build Beyond the Obvious
 
-A personal portfolio for Griffins Wamalwa, presented as an independent builder's working archive.
+A personal portfolio for Griffins Wamalwa, presented as an independent builder's selected work and working practice.
 
-- Live production site: https://bygriffins.github.io
+- Production site: https://bygriffins.github.io
 - Repository: https://github.com/bygriffins/bygriffins.github.io
-- Current redesign: `redesign/exhibition`
+- Current design branch: `redesign/structured-portfolio`
 - Stack: semantic HTML, CSS and vanilla JavaScript
 - Production hosting: GitHub Pages
-- Review hosting: Vercel preview deployments
 
 ## Creative direction
 
-An editorial, typographic portfolio with a warm paper / ink palette and restrained orange accents. The work is presented as a collection of real projects at different stages, with CSS-built abstract compositions used as illustrations rather than fabricated product screenshots or stock photography.
+A compact, structured portfolio influenced by clean personal developer sites, but retaining an editorial identity: warm paper, near-black ink, restrained orange accents, strong typography and custom CSS project illustrations. The monogram illustration is intentionally not presented as a real portrait. Project illustrations are visual studies, not product screenshots.
 
 ## Structure
 
@@ -23,21 +22,8 @@ An editorial, typographic portfolio with a warm paper / ink palette and restrain
 
 ## Project content
 
-The homepage currently presents NFLY, ExamMate, GeeGee Co., Arverdor International Safaris and African El Suites. Project descriptions and status labels should remain conservative and be updated only when delivery details are verified.
-
-## Local preview
-
-Run `python -m http.server 8000` from the repository root and visit http://localhost:8000.
+The homepage presents NFLY, ExamMate, GeeGee Co., Arverdor International Safaris and African El Suites. Descriptions and status labels should remain conservative and be updated only when delivery details are verified.
 
 ## Publishing safety
 
-The redesign is developed on `redesign/exhibition`. The production `main` branch and GitHub Pages site are intentionally unchanged. Vercel is connected separately for review deployments; the production branch remains `main`. Do not merge or publish until the owner has reviewed the rendered page and approved publication.
-
-## Remaining review items
-
-- Confirm project descriptions and statuses.
-- Replace selected abstract compositions with genuine project screenshots or photography when supplied.
-- Confirm preferred public contact method and verify external destinations.
-- Review typography, spacing and contrast on actual mobile and desktop browsers.
-- Check keyboard navigation, reduced-motion behaviour and browser console.
-- Obtain explicit approval before merging into `main`.
+The structured redesign is developed on `redesign/structured-portfolio`. Production `main` remains unchanged until the owner reviews the rendered page and approves publication. Validate the mobile and desktop layouts, project links, keyboard navigation, reduced-motion behaviour and browser console before merging.
