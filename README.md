@@ -6,7 +6,8 @@ A personal portfolio for Griffins Wamalwa, presented as an independent builder's
 - Repository: https://github.com/bygriffins/bygriffins.github.io
 - Current redesign: `redesign/exhibition`
 - Stack: semantic HTML, CSS and vanilla JavaScript
-- Hosting: GitHub Pages (production branch remains unchanged)
+- Production hosting: GitHub Pages
+- Review hosting: Vercel preview deployments
 
 ## Creative direction
 
@@ -30,7 +31,7 @@ Run `python -m http.server 8000` from the repository root and visit http://local
 
 ## Publishing safety
 
-The redesign is developed on `redesign/exhibition`. The production `main` branch is intentionally unchanged. Do not merge or publish until the owner has reviewed the rendered page and approved publication.
+The redesign is developed on `redesign/exhibition`. The production `main` branch and GitHub Pages site are intentionally unchanged. Vercel is connected separately for review deployments; the production branch remains `main`. Do not merge or publish until the owner has reviewed the rendered page and approved publication.
 
 ## Remaining review items
 
