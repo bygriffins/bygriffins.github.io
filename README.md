@@ -1,40 +1,43 @@
 # GRIFFINS — Build Beyond the Obvious
 
-Personal portfolio presented as an editorial exhibition.
+A personal portfolio for Griffins Wamalwa, presented as an independent builder's working archive.
 
-- Live site: https://bygriffins.github.io
+- Live production site: https://bygriffins.github.io
 - Repository: https://github.com/bygriffins/bygriffins.github.io
-- Creative direction: guided art exhibition; editorial and experimental; poetic and thought-provoking.
-- Stack: static HTML, CSS and vanilla JavaScript.
-- Hosting: GitHub Pages.
+- Current redesign: `redesign/exhibition`
+- Stack: semantic HTML, CSS and vanilla JavaScript
+- Production hosting: GitHub Pages
+- Review hosting: Vercel preview deployments
+
+## Creative direction
+
+An editorial, typographic portfolio with a warm paper / ink palette and restrained orange accents. The work is presented as a collection of real projects at different stages, with CSS-built abstract compositions used as illustrations rather than fabricated product screenshots or stock photography.
 
 ## Structure
-- `index.html` — exhibition homepage
-- `css/site.css` — design tokens, layouts, responsive rules and motion
-- `js/site.js` — accessible navigation, current-room indicator and reveal motion
-- `assets/griffins-mark.svg` — original favicon
+
+- `index.html` — portfolio content and semantic page structure
+- `css/site.css` — design tokens, responsive layout and visual compositions
+- `js/site.js` — accessible responsive navigation
+- `assets/griffins-mark.svg` — favicon
 - `404.html` — not-found page
 
+## Project content
+
+The homepage currently presents NFLY, ExamMate, GeeGee Co., Arverdor International Safaris and African El Suites. Project descriptions and status labels should remain conservative and be updated only when delivery details are verified.
+
 ## Local preview
+
 Run `python -m http.server 8000` from the repository root and visit http://localhost:8000.
 
 ## Publishing safety
-The redesign is developed on `redesign/exhibition`. The production `main` branch is intentionally unchanged. Do not merge until the preview passes the acceptance checklist and the owner approves publication.
 
-## Content and asset policy
-- The abstract compositions are original CSS artwork, not photographs of actual projects.
-- Project descriptions are conservative and should be expanded only with verified delivery details.
-- NFLY and African El Suites case-study destinations are intentionally withheld until their exact public URLs are confirmed.
-- Add genuine project photography and a portrait when supplied.
-- Confirm the preferred public contact email before adding a mail link.
-- Verify every external project destination before publication.
+The redesign is developed on `redesign/exhibition`. The production `main` branch and GitHub Pages site are intentionally unchanged. Vercel is connected separately for review deployments; the production branch remains `main`. Do not merge or publish until the owner has reviewed the rendered page and approved publication.
 
-## Acceptance checklist
-- [ ] Confirm project descriptions and statuses.
-- [ ] Add genuine project images and portrait if desired.
-- [ ] Confirm public contact email.
-- [ ] Verify external destinations.
-- [ ] Test mobile menu, keyboard navigation and reduced motion.
-- [ ] Check browser console and font loading.
-- [ ] Verify GitHub Pages preview and refresh behaviour.
-- [ ] Obtain approval before merging into `main`.
+## Remaining review items
+
+- Confirm project descriptions and statuses.
+- Replace selected abstract compositions with genuine project screenshots or photography when supplied.
+- Confirm preferred public contact method and verify external destinations.
+- Review typography, spacing and contrast on actual mobile and desktop browsers.
+- Check keyboard navigation, reduced-motion behaviour and browser console.
+- Obtain explicit approval before merging into `main`.
