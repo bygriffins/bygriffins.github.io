@@ -323,3 +323,13 @@ body.motion-reduced *,body.motion-reduced *::before,body.motion-reduced *::after
 .case-page[data-project="african-el-suites"] .case-art:before{width:53%;height:70%;aspect-ratio:auto;border-radius:0;right:12%;top:14%}
 @media(max-width:760px){.case-page{padding-top:45px}.case-hero{grid-template-columns:1fr;gap:36px;padding:65px 0 50px}.case-art{width:min(75%,390px);justify-self:end}.case-meta{grid-template-columns:1fr 1fr;margin-bottom:55px}.case-body{grid-template-columns:1fr;gap:28px}.case-sections{gap:42px}.case-end{margin-top:70px}}
 @media(max-width:480px){.case-hero h1{font-size:clamp(56px,14vw,76px)}.case-intro{font-size:13px}.case-art{width:82%}.case-meta{grid-template-columns:1fr 1fr;gap:18px 12px}.case-focus{grid-template-columns:1fr}.case-section p{font-size:12px}.case-end{align-items:flex-start;flex-direction:column}}
+
+@media(max-width:760px){
+  .case-layout .site-header .primary-nav{
+    display:flex;position:static;grid-column:2;grid-row:1;
+    flex-direction:row;align-items:center;gap:clamp(10px,3vw,20px);
+    padding:0;border:0;box-shadow:none;background:transparent;
+  }
+  .case-layout .site-header .primary-nav a{font-size:8px;white-space:nowrap}
+  .case-layout .site-header{grid-template-columns:auto 1fr;gap:12px}
+}
