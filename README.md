@@ -21,6 +21,7 @@ The site is designed around the identity of a founder-engineer and independent b
 - `js/site.js` — responsive navigation, year and motion preference controls
 - `assets/griffins-mark.svg` — favicon
 - `404.html` — not-found page
+- `projects/*.html` — dedicated editorial case studies for the five selected projects
 
 ## Current content notes
 
@@ -28,6 +29,7 @@ The site is designed around the identity of a founder-engineer and independent b
 - The contact section currently links to the public GitHub profile. Add the confirmed public email address and any approved LinkedIn/WhatsApp links before final publication.
 - Project descriptions and status labels should remain conservative and be updated only when delivery details are verified.
 - Project artwork is original CSS composition, not a claim to show product screenshots.
+- Case studies describe verified scope and current direction at a high level; do not add performance metrics, customer counts or feature claims without evidence.
 
 ## Quality and publishing
 
