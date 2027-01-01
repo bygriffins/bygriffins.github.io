@@ -12,7 +12,7 @@ A personal portfolio for Griffins Wamalwa, positioned around the practice of bui
 
 Editorial luxury with Swiss-modernist typography, warm ivory and near-black surfaces, restrained orange accents, architectural geometry and carefully controlled material effects. The visual language is deliberate and tactile rather than a conventional developer template or an imitation of an iPhone interface.
 
-The site is designed around the identity of a founder-engineer and independent builder. Selected projects lead; capabilities are demonstrated through the work and the thinking behind it rather than progress bars or a traditional skills inventory.
+The site is designed around the identity of a founder-engineer and independent builder. Selected projects lead; capabilities are demonstrated through the work and the thinking behind it rather than progress bars or a traditional skills inventory. A dedicated capabilities index covers company building, product thinking, engineering and applied technology.
 
 ## Structure
 
@@ -33,6 +33,6 @@ The site is designed around the identity of a founder-engineer and independent b
 
 ## Quality and publishing
 
-The redesign is developed on `redesign/griffins-2027`. Production `main` remains unchanged.
+The redesign is developed on `redesign/griffins-2027-review`. Production `main` remains unchanged.
 
 Before merging or publishing, review the rendered desktop and mobile layouts, test keyboard navigation and the motion control, verify all project and contact links, check reduced-motion behaviour, and inspect the browser console. Keep the page usable if external fonts or optional visual enhancements fail to load.
